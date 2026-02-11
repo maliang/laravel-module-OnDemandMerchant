@@ -1,0 +1,24 @@
+{
+    "name": "OnDemandMerchant",
+    "alias": "ondemandmerchant",
+    "description": "按需服务商户管理中心后台模块",
+    "keywords": ["merchant", "ondemand", "backend"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Commerce", "OnDemand"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\OnDemandMerchant\\Providers\\OnDemandMerchantServiceProvider",
+        "Modules\\OnDemandMerchant\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
